@@ -1,0 +1,36 @@
+@import url('https://db.onlinewebfonts.com/c/8cd9accb5ae8738244cc2b1b1eb10ea5?family=Corporate+A+Regular');
+
+header{
+    height: 80px;
+    background-color: black;
+    color:white;
+    padding:10px;
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+}
+header h1{
+    font-size: 44px;
+    margin:0;
+}
+.H-izq{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    gap:10px;
+    
+}
+.H-der{
+    display: flex;
+    justify-content: space-around;
+    border:1px solid white;
+}
+.logoMercedes{
+    width: 67px;
+}
+.texto-mercedes{
+    font-family: "Corporate A Regular", Georgia, serif;
+    
+}

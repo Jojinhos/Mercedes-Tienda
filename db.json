@@ -1,0 +1,117 @@
+{
+    "coches": [
+        {
+            "id": "1",
+            "nombre": "Mercedes-Benz ClA",
+            "modelo": "Mercedes-Benz CLA 220",
+            "gama": "Berlina",
+            "precio": 46711,
+            "velocidad Máxima": "240 km/h",
+            "tipo de combustible": "Gasolina",
+            "potencia": "140 kW + 22 kW (190 CV + 30 CV)",
+            "Tipo de propulsión": "Tracción delantera",
+            "plazas de asiento": 5,
+            "puertas": 4,
+            "Capacidad del depósito(de serie)": "43 l"
+        },
+        {
+            "id": "2",
+            "nombre": "Mercedes-Benz Clase C",
+            "modelo": "Mercedes-Benz Clase C 250d 4MATIC",
+            "gama": "Berlina",
+            "precio": 52025,
+            "velocidad Máxima": "238 km/h",
+            "tipo de combustible": "Diésel",
+            "potencia": "147 kW + 17 kW (200 CV + 23 CV)[4]",
+            "Tipo de propulsión": "Tracción integral",
+            "plazas de asiento": 5,
+            "puertas": 4,
+            "Capacidad del depósito(de serie)": "66 l"  
+        },
+        {
+            "id": "3",
+            "nombre": "Mercedes-Benz Clase E",
+            "modelo": "Mercedes-Benz E 200",
+            "gama": "Berlina",
+            "precio": 52025,
+            "velocidad Máxima": "240 km/h",
+            "tipo de combustible": "Gasolina",
+            "potencia": "150 kW + 17 kW (204 CV + 23 CV)[b]",
+            "Tipo de propulsión": "Tracción trasera",
+            "plazas de asiento": 5,
+            "puertas": 4,
+            "Capacidad del depósito(de serie)": "66 l"  
+        },
+        {
+          "id": "4",
+            "nombre": "Mercedes-Benz Clase S",
+            "modelo": "Mercedes-Benz S 450 d 4MATIC",
+            "gama": "Berlina",
+            "precio": 127557,
+            "velocidad Máxima": "250 km/h",
+            "tipo de combustible": "Diésel",
+            "potencia": "270 kW + 17 kW (367 CV + 23 CV)[b]",
+            "Tipo de propulsión": "Tracción integral",
+            "plazas de asiento": 5,
+            "puertas": 4,
+            "Capacidad del depósito(de serie)": "76 l"  
+        },
+        {
+          "id": "5",
+            "nombre": "Mercedes-Benz Clase A ",
+            "modelo": "Mercedes-Benz A 200",
+            "gama": "Compacto",
+            "precio": 39286,
+            "velocidad Máxima": "225 km/h",
+            "tipo de combustible": "Gasolina",
+            "potencia": "120 kW + 10 kW (163 CV + 14 CV)[b]",
+            "Tipo de propulsión": "Tracción delantera",
+            "plazas de asiento": 5,
+            "puertas": 5,
+            "Capacidad del depósito(de serie)": "43 l"  
+        },
+        {
+          "id": "6",
+            "nombre": "Mercedes-Benz GLE Coupé ",
+            "modelo": "Mercedes-Benz GLE 450 d 4MATIC",
+            "gama": "SUV & Todoterreno",
+            "precio": 108000,
+            "velocidad Máxima": "250 km/h",
+            "tipo de combustible": "Diésel",
+            "potencia": "270 kW + 17 kW (367 CV + 23 CV)[7]",
+            "Tipo de propulsión": "Tracción integral",
+            "plazas de asiento": 5,
+            "puertas": 5,
+            "Capacidad del depósito(de serie)": "85 l"  
+        },
+        {
+          "id": "7",
+            "nombre": "Mercedes-Maybach GLS ",
+            "modelo": "Mercedes-Maybach GLS 680",
+            "gama": "SUV & Todoterreno",
+            "precio": 108000,
+            "velocidad Máxima": "250 km/h",
+            "tipo de combustible": "Gasolina",
+            "potencia": "450 kW + 17 kW (612 CV + 23 CV)[b]",
+            "Tipo de propulsión": "Tracción integral",
+            "plazas de asiento": 5,
+            "puertas": 5,
+            "Capacidad del depósito(de serie)": "90 l"  
+        },
+        {
+          "id": "8",
+            "nombre": "Mercedes-AMG Clase G ",
+            "modelo": "Mercedes-AMG G 63",
+            "gama": "SUV & Todoterreno",
+            "precio": 225174,
+            "velocidad Máxima": "220 km/h",
+            "tipo de combustible": "Gasolina",
+            "potencia": "430 kW + 15 kW (585 CV + 20 CV)",
+            "Tipo de propulsión": "Tracción integral",
+            "plazas de asiento": 5,
+            "puertas": 5,
+            "Capacidad del depósito(de serie)": "100 l"  
+        }
+        
+    ]
+}

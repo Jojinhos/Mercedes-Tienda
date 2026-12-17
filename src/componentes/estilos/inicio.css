@@ -1,0 +1,135 @@
+.Anuncio-1{
+    width: 100%;
+    
+    background-image: url('../../Media/mercedes-clase-c1.jpg');
+    background-size: cover;
+    background-position: right center;
+    background-repeat: no-repeat;
+    height: 76vh; 
+}
+.Anuncio-Mensaje{
+    width: 600px;
+    position: relative;
+    left: 50px;
+    top: 100px;
+    font-size: 30px;
+    
+}
+.Anuncio-Mensaje h1{
+    margin: 0;
+}
+.Anuncio-Mensaje p{
+    font-size: 20px;
+}
+.Anuncio-Mensaje button{
+    font-size: 27px;
+    border-radius: 30px;
+    padding: 7px;
+    border:none;
+}
+.area-anuncios{
+    width: 90%;
+    margin: auto;
+}
+.zona-anuncio{
+    display: flex;
+    justify-content: center;
+    gap:20px;
+}
+.titulo-anuncio-a{
+    font-size: 50px;
+}
+.largo-ta1{
+    width: 60%;
+}
+.largo-ta2{
+    width:35% ;
+}
+.tarjeta-anuncio{
+    
+    background-color: black;
+    color: white;
+    height: 29em;
+    border-radius: 15px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+.contenedor-foto {
+    width: 100%;
+    height: 100%;
+    overflow: hidden; 
+}
+
+
+.foto-cartel{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  
+    transition: transform 0.4s ease;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+.tarjeta-anuncio:hover .foto-cartel {
+    transform: scale(1.1);
+}
+.titulo-cartel{
+     width: 100%;
+    
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.titulo-cartel h1{
+    margin:0;
+}
+.zona-gamas{
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap:30px;
+    padding-top: 60px;
+}
+a{
+    text-decoration: none;
+}
+.gama-tarjeta{
+    position: relative;
+    min-height: 74px;
+    padding: 7px;
+    color:white;
+    text-decoration: none;
+    width: 50%;
+    border-radius: 10px;
+    
+    background-color: black;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.gama-tarjeta:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px #d1d1d11a;
+}
+.gama-tarjeta article {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+.gama-tarjeta h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: white;
+    align-self: flex-end;
+}
+.imagen-gama{
+    width: 230px;
+    max-width: 55%;
+    height: auto;
+    object-fit: contain;
+    margin-top: -75px; /* Sube el coche para que asome por encima de la tarjeta */
+    pointer-events: none;
+}
